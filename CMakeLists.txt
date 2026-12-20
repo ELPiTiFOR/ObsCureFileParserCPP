@@ -93,3 +93,8 @@ target_compile_options(ObsCureFileParserGUI PRIVATE
 if(WIN32)
     set_target_properties(ObsCureFileParserGUI PROPERTIES WIN32_EXECUTABLE TRUE)
 endif()
+
+install(DIRECTORY src/
+    DESTINATION dist/include/ocfp_logic
+    FILES_MATCHING PATTERN "*.hh"
+)
